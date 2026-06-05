@@ -1,0 +1,87 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+lib-cov
+coverage
+*.lcov
+.nyc_output
+
+# Grunt & Bower
+.grunt
+bower_components
+
+# Build & Dependency directories
+build/
+dist/
+node_modules/
+jspm_packages/
+.lock-wscript
+
+# TypeScript
+typings/
+*.tsbuildinfo
+
+# Caches
+.npm
+.eslintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.cache
+.parcel-cache
+
+# Framework Builds
+.next
+out
+.nuxt
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+.tern-port
+.vscode-test
+
+# Environment variables
+.env
+.env.test
+.env.production
+.env.local
+
+# Yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Generated Files (Word Exports)
+*.docx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
